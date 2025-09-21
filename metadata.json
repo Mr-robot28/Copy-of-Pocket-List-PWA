@@ -1,0 +1,5 @@
+{
+  "name": "Pocket List PWA",
+  "description": "A lightning-fast, offline-first PWA todo list that syncs across tabs via localStorage. Built with React, TypeScript, and Tailwind CSS for a modern, polished user experience.",
+  "requestFramePermissions": []
+}
